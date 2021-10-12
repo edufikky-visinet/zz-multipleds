@@ -1,0 +1,22 @@
+package com.dhasatra.multipleds.config;
+
+import org.springframework.boot.context.properties.ConfigurationProperties;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.context.annotation.PropertySource;
+
+import lombok.Getter;
+import lombok.Setter;
+
+@Setter
+@Getter
+@Configuration
+@PropertySource("classpath:application.yml")
+@ConfigurationProperties("spring.datasource-local.hikari")
+public class HikariPropertiesLocal
+{
+	private String poolName;
+    private int minimumIdle;
+    private int maximumPoolSize;
+    private int idleTimeout;
+    
+}

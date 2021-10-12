@@ -1,0 +1,30 @@
+spring:
+   datasource-prod:
+      driver-class-name: org.postgresql.Driver
+      # local db "starremitva-prodtest"
+      #jdbc-url: jdbc:postgresql://localhost:5432/starremitva-prodtest?createDatabaseIfNotExist=false
+      # prod db
+      jdbc-url: jdbc:postgresql://117.54.126.61:5432/starremitva?createDatabaseIfNotExist=false
+      username: sa
+      # local db "starremitva-prodtest"
+      #password: sa
+      # prod db
+      password: zWzsMyc2kHgu7j8LnfATfKAeXAVLx6
+      hikari:
+        idle-timeout: 10000
+        maximum-pool-size: 1
+        minimum-idle: 1
+        pool-name: ProdHikariPool
+   datasource-local:
+      driver-class-name: org.postgresql.Driver
+      # local db "starremitva"
+      #jdbc-url: jdbc:postgresql://localhost:5432/starremitva?createDatabaseIfNotExist=false
+      # local db "starremitva-prodtest"
+      jdbc-url: jdbc:postgresql://localhost:5432/starremitva-prodtest?createDatabaseIfNotExist=false
+      username: sa
+      password: sa
+      hikari:
+        idle-timeout: 10000
+        maximum-pool-size: 10
+        minimum-idle: 5
+        pool-name: LocalHikariPool
