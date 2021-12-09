@@ -32,9 +32,9 @@ public class HikariConfigProd extends HikariConfig
     {
         this.hikariPropertiesProd = hikariPropertiesProd;
         setPoolName(this.hikariPropertiesProd.getPoolName());
-        setMinimumIdle(this.hikariPropertiesProd.getMinimumIdle());
+        //setMinimumIdle(this.hikariPropertiesProd.getMinimumIdle());
         setMaximumPoolSize(this.hikariPropertiesProd.getMaximumPoolSize());
-        setIdleTimeout(this.hikariPropertiesProd.getIdleTimeout());
+        //setIdleTimeout(this.hikariPropertiesProd.getIdleTimeout());
     }
     
 }

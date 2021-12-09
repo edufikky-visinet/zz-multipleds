@@ -5,11 +5,11 @@
 	<modelVersion>4.0.0</modelVersion>
 
 	<groupId>com.dhasatra.multipleds</groupId>
-	<artifactId>multipleds</artifactId>
+	<artifactId>zz-multipleds</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<packaging>jar</packaging>
 
-	<name>multipleds</name>
+	<name>zz-multipleds</name>
 	<description>Multiple datasource app</description>
 
 	<parent>

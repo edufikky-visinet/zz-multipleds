@@ -10,13 +10,13 @@ import lombok.Setter;
 @Setter
 @Getter
 @Configuration
-@PropertySource("classpath:application.yml")
+@PropertySource("classpath:application-${spring.profiles.active}.yml")
 @ConfigurationProperties("spring.datasource-prod.hikari")
 public class HikariPropertiesProd
 {
 	private String poolName;
-    private int minimumIdle;
+    //private int minimumIdle;
     private int maximumPoolSize;
-    private int idleTimeout;
+    //private int idleTimeout;
     
 }

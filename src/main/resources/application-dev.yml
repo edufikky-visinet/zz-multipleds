@@ -1,0 +1,18 @@
+spring:
+   datasource-prod:
+      driver-class-name: org.postgresql.Driver
+      #jdbc-url: jdbc:postgresql://117.54.126.61:5432/starremitva?createDatabaseIfNotExist=false
+      jdbc-url: jdbc:postgresql://192.168.100.7:5432/starremitva?createDatabaseIfNotExist=false
+      username: sa
+      password: zWzsMyc2kHgu7j8LnfATfKAeXAVLx6
+      hikari:
+        maximum-pool-size: 1
+        pool-name: ProdHikariPool
+   datasource-dev:
+      driver-class-name: org.postgresql.Driver
+      jdbc-url: jdbc:postgresql://localhost:5432/backup_prod?createDatabaseIfNotExist=false
+      username: sa
+      password: sa
+      hikari:
+        maximum-pool-size: 1
+        pool-name: DevHikariPool

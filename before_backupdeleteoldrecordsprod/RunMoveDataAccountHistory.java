@@ -20,7 +20,7 @@ import lombok.extern.log4j.Log4j2;
 
 @Log4j2
 //@Component
-public class Run implements CommandLineRunner
+public class RunMoveDataAccountHistory implements CommandLineRunner
 {
 	@Autowired
 	private AccountHistoryRepositoryProd accountHistoryRepositoryProd;
