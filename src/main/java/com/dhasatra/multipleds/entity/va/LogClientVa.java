@@ -55,4 +55,7 @@ public class LogClientVa
 	@Column(name = "va")
 	private String vaNumber;
 	
+	@Column(name = "resptime")
+	private Long respTime;
+	
 }

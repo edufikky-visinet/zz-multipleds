@@ -33,10 +33,10 @@ public class RunBackupAccountHistory implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 11660973l;
+		long idGreater = 14367897l;
 		
-		int limit = 24000;
-		int totalPages = 2;
+		int limit = 6923;
+		int totalPages = 1;
 		
 		Long lastId = null;
 		for(int i=0; i<totalPages; i++)

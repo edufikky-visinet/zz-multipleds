@@ -58,8 +58,8 @@ public class TransactionVa
 	@Column(name = "businessdate")
 	private Date businessDate;
 	
-	@Column(name = "reversaloriid")
-	private Long reversalOriId;
+//	@Column(name = "reversaloriid")
+//	private Long reversalOriId;
 	
 	@Column(name = "settlementpartnerstatus")
 	private Boolean settlementPartnerStatus;
@@ -102,5 +102,14 @@ public class TransactionVa
 	
 	@Column(name = "rebateamount")
 	private BigDecimal rebateAmount = BigDecimal.ZERO;
+	
+	@Column(name = "pendingcredit")
+	private boolean pendingCredit = false;
+	
+	@Column(name = "pendingbalance")
+	private boolean pendingBalance = false;
+	
+	@Column(name = "partnerreconciliationhistory")
+	private Long partnerReconciliationHistory;
 	
 }

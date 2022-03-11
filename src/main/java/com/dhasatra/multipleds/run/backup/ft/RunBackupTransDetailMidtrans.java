@@ -33,9 +33,9 @@ public class RunBackupTransDetailMidtrans implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 5832081l;
+		long idGreater = 7192457l;
 		
-		int limit = 295;
+		int limit = 8354;
 		int totalPages = 1;
 		
 		Long lastTransId = null;

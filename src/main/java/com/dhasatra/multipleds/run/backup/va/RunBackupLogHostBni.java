@@ -33,9 +33,9 @@ public class RunBackupLogHostBni implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 6491252l;
+		long idGreater = 7296615l;
 		
-		int limit = 1191;
+		int limit = 5363;
 		int totalPages = 1;
 		
 		Long lastId = null;

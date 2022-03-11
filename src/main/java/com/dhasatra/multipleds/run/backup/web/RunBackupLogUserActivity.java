@@ -33,10 +33,10 @@ public class RunBackupLogUserActivity implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 6255l;
+		long idGreater = 7575l;
 		
 		int limit = 100;
-		int totalPages = 52;
+		int totalPages = 10;
 		
 		Long lastId = null;
 		for(int i=0; i<totalPages; i++)

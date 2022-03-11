@@ -33,9 +33,9 @@ public class RunBackupPartnerRegistrationVaBniPlink implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 79l;
+		long idGreater = 8420l;
 		
-		int limit = 79;
+		int limit = 8341;
 		int totalPages = 1;
 		
 		Long lastId = null;

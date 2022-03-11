@@ -33,9 +33,9 @@ public class RunBackupTransaction implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 5834822l;
+		long idGreater = 7194547l;
 		
-		int limit = 62;
+		int limit = 6080;
 		int totalPages = 1;
 		
 		Long lastId = null;

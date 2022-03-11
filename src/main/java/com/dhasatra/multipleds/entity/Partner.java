@@ -34,5 +34,11 @@ public class Partner
 	
 	@Column(name = "shortnameclient")
 	private String shortNameClient;
+    
+    @Column(name = "pendingcredit")
+	private boolean pendingCredit = false;
+	 
+	@Column(name = "pendingbalance")
+	private boolean pendingBalance = false;
 	
 }

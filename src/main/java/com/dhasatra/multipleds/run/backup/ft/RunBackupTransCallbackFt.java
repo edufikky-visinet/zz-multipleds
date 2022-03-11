@@ -33,9 +33,9 @@ public class RunBackupTransCallbackFt implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 1118184l;
+		long idGreater = 1474401l;
 		
-		int limit = 153;
+		int limit = 6217;
 		int totalPages = 1;
 		
 		Long lastId = null;

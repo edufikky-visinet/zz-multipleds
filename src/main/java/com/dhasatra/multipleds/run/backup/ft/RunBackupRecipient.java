@@ -33,9 +33,9 @@ public class RunBackupRecipient implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 985330l;
+		long idGreater = 1268567l;
 		
-		int limit = 114;
+		int limit = 3237;
 		int totalPages = 1;
 		
 		Long lastId = null;

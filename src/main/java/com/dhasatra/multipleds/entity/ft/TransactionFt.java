@@ -19,8 +19,8 @@ public class TransactionFt
 	@Id
 	private Long id;
 	
-	@Column(name = "logclient")
-	private Long logClientId;
+//	@Column(name = "logclient")
+//	private Long logClientId;
 	
 	@Column(name = "client")
 	private String clientId;

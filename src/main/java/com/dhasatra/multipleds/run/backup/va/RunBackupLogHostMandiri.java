@@ -33,9 +33,9 @@ public class RunBackupLogHostMandiri implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 2280674l;
+		long idGreater = 2714084l;
 		
-		int limit = 54;
+		int limit = 33410;
 		int totalPages = 1;
 		
 		Long lastId = null;

@@ -33,9 +33,9 @@ public class RunBackupLogHostPlink implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 162l;
+		long idGreater = 169046l;
 		
-		int limit = 162;
+		int limit = 8884;
 		int totalPages = 1;
 		
 		Long lastId = null;

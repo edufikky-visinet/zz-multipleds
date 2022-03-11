@@ -1,7 +1,8 @@
 package com.dhasatra.multipleds.entity.va;
 
-import javax.persistence.EmbeddedId;
+import javax.persistence.Column;
 import javax.persistence.Entity;
+import javax.persistence.Id;
 import javax.persistence.Table;
 
 import lombok.Getter;
@@ -11,12 +12,18 @@ import lombok.Setter;
 @Table(name = "merchant", schema = "va")
 @Getter @Setter
 public class Merchant 
-{	
-	@EmbeddedId
-	private MerchantId id;
+{
+	@Id
+	private Long id;
+	
+	@Column(name = "merchantid")
+	private String merchantId;
 	
 	private String name;
 	
-	private boolean active;
+	@Column(name = "client")
+	private String clientId;
+		
+	private boolean active = false;
 
 }

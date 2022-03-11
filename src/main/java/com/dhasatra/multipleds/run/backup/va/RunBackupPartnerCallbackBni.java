@@ -33,10 +33,10 @@ public class RunBackupPartnerCallbackBni implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 2124357l;
+		long idGreater = 2771242l;
 		
-		int limit = 25000;
-		int totalPages = 40;
+		int limit = 46885;
+		int totalPages = 1;
 		
 		Long lastId = null;
 		for(int i=0; i<totalPages; i++)

@@ -33,9 +33,9 @@ public class RunBackupLogClientVa implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 17471104l;
+		long idGreater = 20459399l;
 		
-		int limit = 748;
+		int limit = 295;
 		int totalPages = 1;
 		
 		Long lastId = null;

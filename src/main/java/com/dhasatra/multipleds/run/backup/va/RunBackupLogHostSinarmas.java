@@ -33,10 +33,10 @@ public class RunBackupLogHostSinarmas implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 24337l;
+		long idGreater = 45650l;
 		
-		int limit = 1000;
-		int totalPages = 14;
+		int limit = 21313;
+		int totalPages = 1;
 		
 		Long lastId = null;
 		for(int i=0; i<totalPages; i++)

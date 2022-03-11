@@ -33,10 +33,10 @@ public class RunBackupTransCallbackVa implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 5834798l;
+		long idGreater = 7194549l;
 		
-		int limit = 50000;
-		int totalPages = 40;
+		int limit = 15163;
+		int totalPages = 1;
 		
 		Long lastTransId = null;
 		for(int i=0; i<totalPages; i++)

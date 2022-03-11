@@ -33,10 +33,10 @@ public class RunBackupTransProcessOnline implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 5834822l;
+		long idGreater = 7194547l;
 		
-		int limit = 100;
-		int totalPages = 8;
+		int limit = 6034;
+		int totalPages = 1;
 		
 		Long lastTransId = null;
 		for(int i=0; i<totalPages; i++)

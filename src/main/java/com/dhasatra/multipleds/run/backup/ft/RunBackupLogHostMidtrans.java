@@ -33,10 +33,10 @@ public class RunBackupLogHostMidtrans implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 840710l;
+		long idGreater = 1176269l;
 		
-		int limit = 1000; 
-		int totalPages = 15;
+		int limit = 5939; 
+		int totalPages = 1;
 		
 		Long lastId = null;
 		for(int i=0; i<totalPages; i++)

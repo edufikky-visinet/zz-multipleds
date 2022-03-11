@@ -32,12 +32,12 @@ public class RunBackupEmail implements CommandLineRunner
 	{
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		Date dateLess = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss.SSS").parse("2021-09-01 00:00:00.000");
+		Date dateLess = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss.SSS").parse("2021-11-01 00:00:00.000");
 		
-		int limit = 1000;
-		int totalPages = 6;
+		int limit = 409;
+		int totalPages = 1;
 				
-		long idGreater = 39839l;
+		long idGreater = 48700l;
 		
 		Long lastId = null;
 		for(int i=0; i<totalPages; i++)

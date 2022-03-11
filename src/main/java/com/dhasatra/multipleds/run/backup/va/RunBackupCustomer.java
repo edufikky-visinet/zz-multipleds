@@ -33,10 +33,10 @@ public class RunBackupCustomer implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		int limit = 25000;
-		int totalPages = 40;
+		long idGreater = 10149242l;
 		
-		long idGreater = 7853027l;
+		int limit = 25000;
+		int totalPages = 2;		
 				
 		Long lastId = null;
 		for(int i=0; i<totalPages; i++)

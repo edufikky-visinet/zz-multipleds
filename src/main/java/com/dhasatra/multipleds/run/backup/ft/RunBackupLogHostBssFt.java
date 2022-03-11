@@ -33,10 +33,10 @@ public class RunBackupLogHostBssFt implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 2496086l;
+		long idGreater = 3207988l;
 		
-		int limit = 1000;
-		int totalPages = 21;
+		int limit = 11902;
+		int totalPages = 1;
 		
 		Long lastId = null;
 		for(int i=0; i<totalPages; i++)

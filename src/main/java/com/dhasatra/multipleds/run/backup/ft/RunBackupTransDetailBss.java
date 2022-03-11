@@ -33,9 +33,9 @@ public class RunBackupTransDetailBss implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 5834822l;
+		long idGreater = 7194547l;
 		
-		int limit = 14;
+		int limit = 485;
 		int totalPages = 1;
 		
 		Long lastTransId = null;

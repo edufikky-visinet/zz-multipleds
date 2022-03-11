@@ -66,4 +66,7 @@ public class LogClientFt
     @Column(name = "partnerinquiry")
 	private String partnerNameInquiry;
     
+    @Column(name = "resptime")
+	private Long respTime;
+    
 }

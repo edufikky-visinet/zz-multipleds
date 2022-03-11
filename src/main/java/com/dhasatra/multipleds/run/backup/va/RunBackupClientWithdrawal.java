@@ -33,10 +33,10 @@ public class RunBackupClientWithdrawal implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 7815l;
+		long idGreater = 9300l;
 		
-		int limit = 1000;
-		int totalPages = 7;
+		int limit = 100;
+		int totalPages = 10;
 		
 		Long lastId = null;
 		for(int i=0; i<totalPages; i++)

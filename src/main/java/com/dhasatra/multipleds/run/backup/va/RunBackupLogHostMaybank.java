@@ -33,10 +33,10 @@ public class RunBackupLogHostMaybank implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 234841l;
+		long idGreater = 330385l;
 		
-		int limit = 1000;
-		int totalPages = 134;
+		int limit = 15544;
+		int totalPages = 1;
 		
 		Long lastId = null;
 		for(int i=0; i<totalPages; i++)

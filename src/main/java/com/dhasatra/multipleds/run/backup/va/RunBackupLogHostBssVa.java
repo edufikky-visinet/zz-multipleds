@@ -33,9 +33,9 @@ public class RunBackupLogHostBssVa implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 4038l;
+		long idGreater = 8363l;
 		
-		int limit = 38;
+		int limit = 4325;
 		int totalPages = 1;
 		
 		Long lastId = null;

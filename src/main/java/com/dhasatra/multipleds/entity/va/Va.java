@@ -43,9 +43,6 @@ public class Va
 	@Column(name = "customer")
 	private Long customerId;
 	
-	@Column(name = "merchant")
-	private String merchantId;
-	
 	@Column(name = "clientaccount")
 	private String accountNumber;
 	
@@ -54,5 +51,8 @@ public class Va
 	
 	@Column(name = "bankreference")
 	private String bankReference;
+	
+	@Column(name = "merchant")
+	private Long merchantId;
 	
 }

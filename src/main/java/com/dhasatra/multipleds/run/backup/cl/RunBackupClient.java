@@ -32,7 +32,7 @@ public class RunBackupClient implements CommandLineRunner
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
 		int totalPages = 1;
-		int limit = 20;
+		int limit = 25;
 		
 		String lastId = null;
 		for(int i=0; i<totalPages; i++)

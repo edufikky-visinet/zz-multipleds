@@ -33,9 +33,9 @@ public class RunBackupLogHostPermataFt implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 45139l;
+		long idGreater = 211327l;
 		
-		int limit = 139;
+		int limit = 6188;
 		int totalPages = 1;
 		
 		Long lastId = null;

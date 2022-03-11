@@ -33,9 +33,9 @@ public class RunBackupPartnerCallbackMidtrans implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 521929l;
+		long idGreater = 739117l;
 		
-		int limit = 929;
+		int limit = 17188;
 		int totalPages = 1;
 		
 		Long lastId = null;

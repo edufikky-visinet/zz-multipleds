@@ -57,5 +57,14 @@ public class AccountHistory
 	
 	@Column(name = "qristransaction")
     private Long qrisTransactionId;
+	
+	@Column(name = "pendingbalance")
+    private boolean pendingBalance = false;
+	
+	@Column(name = "sumable")
+    private boolean sumable = true;
+	
+	@Column(name = "viewable")
+    private boolean viewable = true;
 
 }

@@ -33,9 +33,9 @@ public class RunBackupTransDetailPermata implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 5834454l;
+		long idGreater = 7193760l;
 		
-		int limit = 496;
+		int limit = 7045;
 		int totalPages = 1;
 		
 		Long lastTransId = null;

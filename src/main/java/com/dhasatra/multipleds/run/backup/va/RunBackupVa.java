@@ -34,11 +34,11 @@ public class RunBackupVa implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		Date startDateTime = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss.SSS").parse("2021-07-01 00:00:00.000");
-		Date endDateTime = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss.SSS").parse("2021-08-31 23:59:59.999");
+		Date startDateTime = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss.SSS").parse("2021-09-01 00:00:00.000");
+		Date endDateTime = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss.SSS").parse("2021-10-31 23:59:59.999");
 		
 		int limit = 50000;
-		int totalPages = 32;
+		int totalPages = 26;
 						
 		for(int i=0; i<totalPages; i++)
 		{

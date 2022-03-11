@@ -33,10 +33,10 @@ public class RunBackupLogClientFt implements CommandLineRunner
 		
 		log.info("\n\nRun {}\n", this.getClass().getName());
 		
-		long idGreater = 1469453l;
+		long idGreater = 1921784l;
 		
-		int limit = 1000;
-		int totalPages = 19;
+		int limit = 2331;
+		int totalPages = 1;
 		
 		Long lastId = null;
 		for(int i=0; i<totalPages; i++)
